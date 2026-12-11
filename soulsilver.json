@@ -118,13 +118,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "6",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "6",
           "rate": "0.15"
@@ -216,7 +216,7 @@
         },
         "variables": {
           "repel": "true",
-          "tod": "165,3,16,3,13,3,165,3,14,5,14,5,15,7,15,8,166,7,166,10,166,7,13,4||163,3,163,3,14,3,163,3,163,5,13,5,164,7,164,8,164,7,15,10,14,7,13,4",
+          "tod": "165,3,16,3,13,3,165,3,14,5,14,5,15,7,15,8,166,7,166,10,166,7,103,4||163,3,163,3,14,3,163,3,163,5,13,5,164,7,164,8,164,7,15,10,14,7,13,4",
           "radio": "311,311,312,312|403,403,403,403",
           "ability": "static|magnet pull|keen eye|intimidate|hustle|pressure|vital spirit|cute charm"
         }
@@ -270,13 +270,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "7",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "7",
           "rate": "0.15"
@@ -368,7 +368,7 @@
         },
         "variables": {
           "repel": "true",
-          "tod": "165,3,16,3,13,3,165,3,14,5,14,5,15,7,15,8,166,7,166,10,166,7,13,4||163,3,163,3,14,3,163,3,163,5,13,5,164,7,164,8,164,7,15,10,14,7,13,4",
+          "tod": "165,3,16,3,13,3,165,3,14,5,14,5,15,7,15,8,166,7,166,10,166,7,103,4||163,3,163,3,14,3,163,3,163,5,13,5,164,7,164,8,164,7,15,10,14,7,13,4",
           "radio": "311,311,312,312|403,403,403,403",
           "ability": "static|magnet pull|keen eye|intimidate|hustle|pressure|vital spirit|cute charm"
         }
@@ -422,13 +422,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "7",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "7",
           "rate": "0.15"
@@ -1659,7 +1659,7 @@
           "rate": "0.2"
         },
         "1": {
-          "number": "21",
+          "number": "31",
           "minLevel": "15",
           "rate": "0.2"
         },
@@ -2378,13 +2378,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "22",
           "maxLevel": "23",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "22",
           "maxLevel": "23",
           "rate": "0.15"
@@ -2672,13 +2672,13 @@
         "rate": "0.5"
       },
       "1": {
-        "number": "165",
+        "number": "167",
         "minLevel": "22",
         "maxLevel": "23",
         "rate": "0.15"
       },
       "2": {
-        "number": "165",
+        "number": "167",
         "minLevel": "22",
         "maxLevel": "23",
         "rate": "0.15"
@@ -2824,13 +2824,13 @@
         "rate": "0.5"
       },
       "1": {
-        "number": "165",
+        "number": "167",
         "minLevel": "26",
         "maxLevel": "27",
         "rate": "0.15"
       },
       "2": {
-        "number": "165",
+        "number": "167",
         "minLevel": "26",
         "maxLevel": "27",
         "rate": "0.15"
@@ -2976,13 +2976,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "21",
           "maxLevel": "23",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "21",
           "maxLevel": "23",
           "rate": "0.15"
@@ -3350,13 +3350,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "26",
           "maxLevel": "27",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "26",
           "maxLevel": "27",
           "rate": "0.15"
@@ -3950,13 +3950,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "24",
           "maxLevel": "26",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "24",
           "maxLevel": "26",
           "rate": "0.15"
@@ -4284,13 +4284,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "7",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "7",
           "rate": "0.15"
@@ -5123,13 +5123,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "31",
           "maxLevel": "32",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "31",
           "maxLevel": "32",
           "rate": "0.15"
@@ -5221,7 +5221,7 @@
         },
         "variables": {
           "repel": "true",
-          "tod": "||195,28,24,28,195,28,24,28,195,30,195,30,20,30,20,30,77,32,195,30,77,32,195,30",
+          "tod": "||195,28,24,28,195,28,24,28,195,30,195,30,20,30,20,30,77,32,295,30,77,32,295,30",
           "radio": "293,293,264,264|418,418,399,399",
           "ability": "static|magnet pull|keen eye|intimidate|hustle|pressure|vital spirit|cute charm"
         }
@@ -5417,13 +5417,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "31",
           "maxLevel": "32",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "31",
           "maxLevel": "32",
           "rate": "0.15"
@@ -5862,13 +5862,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "4",
           "maxLevel": "5",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "4",
           "maxLevel": "5",
           "rate": "0.15"
@@ -6155,13 +6155,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "4",
           "maxLevel": "5",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "4",
           "maxLevel": "5",
           "rate": "0.15"
@@ -6448,13 +6448,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "6",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "6",
           "rate": "0.15"
@@ -6546,7 +6546,7 @@
         },
         "variables": {
           "repel": "true",
-          "tod": "69,6,23,4,69,6,23,4,179,6,179,6,187,6,187,6,19,6,41,4,19,6,41,4||194,6,23,4,194,6,23,4,69,6,69,6,179,6,179,6,194,6,41,4,194,6,41,4",
+          "tod": "69,6,23,4,69,6,23,4,179,6,179,6,187,6,187,6,19,6,41,4,19,6,41,4||194,6,23,4,194,6,23,4,179,6,179,6,187,6,187,6,194,6,41,4,194,6,41,4",
           "radio": "293,293,264,264|418,418,399,399",
           "ability": "static|magnet pull|keen eye|intimidate|hustle|pressure|vital spirit|cute charm"
         }
@@ -7191,13 +7191,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "11",
           "maxLevel": "12",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "11",
           "maxLevel": "12",
           "rate": "0.15"
@@ -7485,13 +7485,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "13",
           "maxLevel": "14",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "13",
           "maxLevel": "14",
           "rate": "0.15"
@@ -7637,13 +7637,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "6",
           "maxLevel": "7",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "6",
           "maxLevel": "7",
           "rate": "0.15"
@@ -7789,13 +7789,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "15",
           "maxLevel": "17",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "15",
           "maxLevel": "17",
           "rate": "0.15"
@@ -7942,13 +7942,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "15",
           "maxLevel": "16",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "15",
           "maxLevel": "16",
           "rate": "0.15"
@@ -8135,13 +8135,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "16",
           "maxLevel": "17",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "16",
           "maxLevel": "17",
           "rate": "0.15"
@@ -10043,13 +10043,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "17",
           "maxLevel": "18",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "17",
           "maxLevel": "18",
           "rate": "0.15"
@@ -10236,13 +10236,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "17",
           "maxLevel": "18",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "17",
           "maxLevel": "18",
           "rate": "0.15"
@@ -11771,13 +11771,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "4",
           "maxLevel": "5",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "4",
           "maxLevel": "5",
           "rate": "0.15"
@@ -13225,13 +13225,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "15",
           "maxLevel": "17",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "15",
           "maxLevel": "17",
           "rate": "0.15"
@@ -13409,13 +13409,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "21",
           "maxLevel": "23",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "21",
           "maxLevel": "23",
           "rate": "0.15"
@@ -14190,12 +14190,12 @@
           "rate": "0.04"
         },
         "9": {
-          "number": "35",
+          "number": "74",
           "minLevel": "8",
           "rate": "0.04"
         },
         "10": {
-          "number": "74",
+          "number": "28",
           "minLevel": "10",
           "rate": "0.01"
         },
@@ -15438,7 +15438,7 @@
         },
         "6": {
           "number": "247",
-          "minLevel": "30",
+          "minLevel": "45",
           "rate": "0.05"
         },
         "7": {
@@ -15468,7 +15468,7 @@
         },
         "variables": {
           "repel": "true",
-          "tod": "||200,45,55,48,200,45,216,46,217,48,217,47,247,30,195,45,42,48,246,20,42,48,246,15",
+          "tod": "||200,45,55,48,200,45,216,46,217,48,217,47,247,45,195,45,42,48,246,20,42,48,246,15",
           "radio": "359,359,296,296|436,436,433,433",
           "ability": "static|magnet pull|keen eye|intimidate|hustle|pressure|vital spirit|cute charm"
         }
@@ -15625,7 +15625,7 @@
         }
       }
     },
-    "Mt. Silver Cave - Moltres's Chamber": {
+    "Mt. Silver Cave - Moltes's Chamber": {
       "Walk": {
         "0": {
           "number": "195",
@@ -16496,13 +16496,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "13",
           "maxLevel": "15",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "13",
           "maxLevel": "15",
           "rate": "0.15"
@@ -16762,13 +16762,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "4",
           "maxLevel": "5",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "4",
           "maxLevel": "5",
           "rate": "0.15"
@@ -17132,13 +17132,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "6",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "6",
           "rate": "0.15"
@@ -17742,7 +17742,7 @@
                 "repel": "true",
                 "tod": "||69,15,92,15,200,15,69,16,93,16,200,16,69,17,92,17,200,17,93,17",
                 "hgssSafariBlocks": "3,0,0,0|24,0,0,0|0,4,0,0|0,35,0,0|0,0,4,0|0,35,56,0|0,0,63,0|0,0,0,3|0,0,0,10|0,0,0,24",
-                "hgssSafariSlots": "122,45,406,47,200,42,353,46,125,41,437,45,374,44,108,40,399,40,283,42|122,45,406,47,200,42,253,46,125,41,437,44,374,44,108,40,399,40,283,42|122,45,406,47,200,42,353,47,125,41,437,44,374,44,108,40,399,40,283,42",
+                "hgssSafariSlots": "122,45,406,47,200,42,353,46,125,41,437,45,374,44,108,40,399,40,283,42|122,45,406,47,200,42,353,46,125,41,437,44,374,44,108,40,399,40,283,42|122,45,406,47,200,42,353,47,125,41,437,44,374,44,108,40,399,40,283,42",
                 "ability": "static|magnet pull|keen eye|intimidate|hustle|pressure|vital spirit|cute charm"
             },
             "0": {
@@ -18906,7 +18906,7 @@
         "Super Rod": {
             "variables": {
                 "hgssSafariBlocks": "0,0,0,15|0,0,0,20",
-                "hgssSafariSlots": "|130,42,130,45|",
+                "hgssSafariSlots": "|341,42,341,45|",
                 "ability": "static|magnet pull|keen eye|intimidate|hustle|pressure|vital spirit|cute charm"
             },
             "0": {
@@ -22429,13 +22429,13 @@
           "rate": "0.5"
         },
         "1": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "7",
           "rate": "0.15"
         },
         "2": {
-          "number": "165",
+          "number": "167",
           "minLevel": "5",
           "maxLevel": "7",
           "rate": "0.15"
@@ -22528,7 +22528,7 @@
         "variables": {
           "repel": "true",
           "dppSwarm": "401",
-          "tod": "13,3,13,3,14,3,16,3,14,5,14,5,15,7,15,7,17,7,25,4,25,7,25,4||163,3,163,3,163,3,163,3,163,5,164,5,164,7,164,7,164,7,25,4,164,7,25,4",
+          "tod": "13,3,13,3,14,3,16,3,14,5,14,5,15,7,15,7,17,7,25,4,25,7,25,4||163,3,163,3,163,3,163,3,163,5,164,5,164,7,164,7,17,7,25,4,164,7,25,4",
           "radio": "325,325,322,322|406,406,455,455",
           "ability": "static|magnet pull|keen eye|intimidate|hustle|pressure|vital spirit|cute charm"
         }
@@ -22553,7 +22553,7 @@
           "rate": "0.15"
         },
         "3": {
-          "number": "165",
+          "number": "167",
           "minLevel": "3",
           "maxLevel": "4",
           "rate": "0.1"
@@ -22594,7 +22594,7 @@
           "rate": "0.15"
         },
         "3": {
-          "number": "166",
+          "number": "168",
           "minLevel": "5",
           "maxLevel": "7",
           "rate": "0.1"
